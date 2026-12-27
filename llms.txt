@@ -1,0 +1,15 @@
+# Quantum bath reliability
+
+How much pure memory suffices for a device that imitates n independent calls of a channel while interacting with an adaptive quantum experimenter?
+
+- Start with README.md for the two sharp asymptotic laws. science/README.md gives the dependencies and the zero-error limit.
+- For allowed interactions, purity, minimax order, conditional labels and the product-input rank lower bound, read science/model.md.
+- For the actual simulator, read science/circuit.md. Follow the update of a live history, then its first exit. The clock and all work bits count. Gate bounds take a controlled dilation as input.
+- For the Gaussian correction, use science/fluctuations.md. The variance estimate applies on overflow up to vanishing exceptional probability. The proof does not assume independent adaptive labels.
+- For exponentially small errors and the inverse rate, use science/reliability.md. Match the fractional-power optimizer to the desired rate. Keep the attainable and tilted spectra distinct.
+- For the failed raw-cost cutoff, feedback at ten calls and the moving probe, use science/example.md. Overflow bounds the simulated error and can be strictly larger.
+- For the learning route, read learning/MILESTONES.md and learning/BRIDGE.md with the selected sections of Watrous.
+- For related work, see references/RELATED_WORK.md and references/references.bib. Credit Douglas for closed service at leading order and the conditional entropy bound.
+- For a finite experiment, read verification/README.md and run python3 verification/check.py from this directory. The script tests the logical register update, not a hardware implementation.
+
+The channel is fixed and known, the bath is initially pure, every output is due immediately and the same unitary is reused. A purified product tester suffices for the converse at the stated scales. No assertion of finite-horizon product optimality or a general mixed-bath law is made.
