@@ -132,3 +132,14 @@ continuity, proving equality.
 The optimizing input can differ from the one used for
 [fixed error](fluctuations.md). For the connection to the exponent of
 a fixed quantum source, see [related work](../references/RELATED_WORK.md).
+
+## Sizing a bath for a specified exponent
+
+For $`\alpha\gt0`$, the operational inverse is
+
+```math
+\lim_{n\to\infty}\frac{\log D_n(2^{-n\alpha})}{n}
+=\inf_{s\gt0}\left[\max_\rho H_{1/(1+s)}(C(\rho))+\frac{\alpha}{s}\right].
+```
+
+Denote the right side by $`A`$. It lies between $`h`$ and $`\log r`$ by monotonicity of Rényi entropy and the large-$`s`$ limit above. Any interior rate strictly above $`A`$ has exponent strictly greater than $`\alpha`$ by testing a suitable $`s`$. For an interior rate below $`A`$, attainment at finite positive $`s_*`$ gives an exponent strictly below $`\alpha`$. Rates below $`h`$ fail even at fixed nontrivial error, and a tape of dimension $`r^n`$ is exact. Squeezing from the applicable sides gives the formula, including the flat case.
