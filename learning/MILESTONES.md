@@ -45,3 +45,7 @@ Section numbers refer to [Watrous and the reading bridge](BRIDGE.md). The middle
 | M30 · What bath should be built? | Combine M19, M24 and M27–M29. Given a target, choose its basis and budget, account for precision, and state where a mixed bath or varying channel changes the problem. | [Synthesis](../science/README.md) · [Inverse law](../science/reliability.md#sizing-a-bath-for-a-specified-exponent) |
 
 [Return to the project](../README.md)
+
+## Applying the final milestone to [biased phase histories in a thermal bath](../science/biased-histories.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 5](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) (Cambridge, 2018) for entropy, relative entropy and the cost of compressing a distribution. Split the history at the midpoint. Track the two independent label lists in incompatible bath bases without delaying any returned qubit. Compare your calculation with the [finite check](../verification/check_biased_histories.py).

@@ -4,6 +4,10 @@
 
 [Results and proofs](science/README.md) · [Qubit example](science/example.md) · [Learning map](learning/MILESTONES.md) · [Finite checks](verification/README.md)
 
+## [Biased phase histories in a thermal bath](science/biased-histories.md)
+
+At half-entropy energy resolution, the optimal adaptive simulation error for biased phase flips equals the largest one-sided gap between the bath and history information distributions, up to vanishing error. The [joint analysis](science/biased-histories.md) connects this model with [Thermal-Dephasing-Resolution](https://github.com/GoGoKo699/Thermal-Dephasing-Resolution).
+
 ## Two ways to size the bath
 
 The device applies one repeated unitary, returns the port after every call and never resets or discards anything. Count the entire bath in qubits, including the clock and temporary work. The error is the worst final half trace distance over all adaptive testers.
